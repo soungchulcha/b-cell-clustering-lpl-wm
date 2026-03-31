@@ -1,0 +1,21 @@
+"patient","timepoint","lymphoma_status","n"
+"Patient1","Post","Lymphoma",386
+"Patient1","Post","Normal B",22
+"Patient1","Pre","Lymphoma",873
+"Patient1","Pre","Normal B",127
+"Patient2","Post","Lymphoma",355
+"Patient2","Post","Normal B",951
+"Patient2","Pre","Lymphoma",416
+"Patient2","Pre","Normal B",247
+"Patient3","Post","Lymphoma",505
+"Patient3","Post","Normal B",469
+"Patient3","Pre","Lymphoma",355
+"Patient3","Pre","Normal B",299
+"Patient4","Post","Lymphoma",37
+"Patient4","Post","Normal B",259
+"Patient4","Pre","Lymphoma",100
+"Patient4","Pre","Normal B",322
+"Patient9","Post","Lymphoma",166
+"Patient9","Post","Normal B",109
+"Patient9","Pre","Lymphoma",76
+"Patient9","Pre","Normal B",139
